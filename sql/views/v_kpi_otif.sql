@@ -49,4 +49,6 @@ FROM      "Ordinato"
 
 LEFT JOIN "Venduto" ON "Ordinato"."OrderID" = "Venduto"."OrderID"
 LEFT JOIN "MasterMaterial" ON "Ordinato"."MaterialID" = "MasterMaterial"."MaterialID"
-LEFT JOIN "MasterCustomer" ON "Ordinato"."CustomerID" = "MasterCustomer"."CustomerID";
+LEFT JOIN "MasterCustomer" ON "Ordinato"."CustomerID" = "MasterCustomer"."CustomerID"
+
+WHERE "Ordinato"."RequestedDate" <= '2024-12-31';
