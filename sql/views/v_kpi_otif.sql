@@ -8,6 +8,10 @@ SELECT
     date_trunc('month', "Ordinato"."RequestedDate")::DATE AS "MonthDate",
     -- OrderID
     "Ordinato"."OrderID",
+    --
+    "Ordinato"."CustomerID",
+    --
+    "Ordinato"."MaterialID",
     -- OnTime (0/1)
     CASE
         WHEN "Venduto"."ShipmentDate" <= "Ordinato"."RequestedDate"
